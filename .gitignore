@@ -1,0 +1,11 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+
+# IDE / editor clutter
+.vscode/.browse.VC.db*
+.vscode/ipch/
